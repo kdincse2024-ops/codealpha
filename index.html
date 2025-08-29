@@ -1,45 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-   <title>Calculator</title>
-   <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" crossorigin="anonymous"></script>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
 </head>
 <body>
-   <div id="calc">
-      <div id="content">
-         <form>
-            <div id="output">
-               <input type="text" id='res'>
-            </div>
-            <div claid="btn">
-               <input type="button" value='C' onclick="Clear()" id="clear">
-               <input type="button" value='⌫' onclick="Back()" id="backspace">
-               <input type="button" value='%' onclick="Solve('%')">
-               <input type="button" value='/' onclick="Solve('/')">
-               <br>
-               <input type="button" value='7' onclick="Solve('7')">
-               <input type="button" value='8' onclick="Solve('8')">
-               <input type="button" value='9' onclick="Solve('9')">
-               <input type="button" value='x' onclick="Solve('*')">
-               <br>
-               <input type="button" value='4' onclick="Solve('4')">
-               <input type="button" value='5' onclick="Solve('5')">
-               <input type="button" value='6' onclick="Solve('6')">
-               <input type="button" value='-' onclick="Solve('-')">
-               <br>
-               <input type="button" value='1' onclick="Solve('1')">
-               <input type="button" value='2' onclick="Solve('2')">
-               <input type="button" value='3' onclick="Solve('3')">
-               <input type="button" value='+' onclick="Solve('+')">
-               <br>
-               <input type="button" value='00' onclick="Solve('00')">
-               <input type="button" value='0' onclick="Solve('0')">
-               <input type="button" value='.' onclick="Solve('.')">
-               <input type="button" value='=' onclick="Result()">
-            </div>
-         </form>
-      </div>
-   </div>
-   <script src='javascript.js'></script>
+    <center><h1 style="font-family:monospace; font-size: 30px;">Image gallery <i class="material-icons">&#xe3b6;</i> </h1></center>
+
+<section class="gallery">
+  <div class="gallery__item">
+    <input type="radio" id="img-1" checked name="gallery" class="gallery__selector"/>
+    <img class="gallery__img" src="https://picsum.photos/id/1015/600/400.jpg" alt=""/>
+    <label for="img-1" class="gallery__thumb"><img src="https://picsum.photos/id/1015/150/100.jpg" alt=""/></label>
+  </div>
+  <div class="gallery__item">
+    <input type="radio" id="img-2" name="gallery" class="gallery__selector"/>
+    <img class="gallery__img" src="https://picsum.photos/id/1039/600/400.jpg" alt=""/>
+    <label for="img-2" class="gallery__thumb"><img src="https://picsum.photos/id/1039/150/100.jpg" alt=""/></label>
+  </div>
+  <div class="gallery__item">
+    <input type="radio" id="img-3" name="gallery" class="gallery__selector"/>
+    <img class="gallery__img" src="https://picsum.photos/id/1057/600/400.jpg" alt=""/>
+    <label for="img-3" class="gallery__thumb"><img src="https://picsum.photos/id/1057/150/100.jpg" alt=""/></label>
+  </div>
+  <div class="gallery__item">
+    <input type="radio" id="img-5" name="gallery" class="gallery__selector"/>
+    <img class="gallery__img" src="https://picsum.photos/id/106/600/400.jpg" alt=""/>
+    <label for="img-4" class="gallery__thumb"><img src="https://picsum.photos/id/106/150/100.jpg" alt=""/></label>
+  </div>
+  <div class="gallery__item">
+    <input type="radio" id="img-6" name="gallery" class="gallery__selector"/>
+    <img class="gallery__img" src="https://picsum.photos/id/106/600/400.jpg" alt=""/>
+    <label for="img-4" class="gallery__thumb"><img src="https://picsum.photos/id/106/150/100.jpg" alt=""/></label>
+  </div>
+  <div class="gallery__item">
+    <input type="radio" id="img-7" name="gallery" class="gallery__selector"/>
+    <img class="gallery__img" src="https://picsum.photos/id/106/600/400.jpg" alt=""/>
+    <label for="img-4" class="gallery__thumb"><img src="https://picsum.photos/id/106/150/100.jpg" alt=""/></label>
+  </div>
+</section>
+
 </body>
 </html>
